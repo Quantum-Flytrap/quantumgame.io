@@ -36,8 +36,8 @@
                 </p>
                 <p>
                   More details in our recent publication,<br />
-                  Piotr Migdał, Klementyna Jankiewicz, Paweł Grabarz, Chiara
-                  Decaroli, Philippe Cochin,
+                  Piotr Migdał, Klementyna Jankiewicz, Wiktoria Grabarz,
+                  Chiara Decaroli, Philippe Cochin,
                   <a href="https://doi.org/10.1117/1.OE.61.8.081808"
                     >Visualizing quantum mechanics in an interactive simulation
                     - Virtual Lab by Quantum Flytrap</a
